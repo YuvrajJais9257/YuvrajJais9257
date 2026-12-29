@@ -186,12 +186,15 @@ Focused implementations exploring different agent architectures, reasoning patte
 
 ---
 
-## GitHub Statistics
+## GitHub Activity
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YuvrajJais9257&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YuvrajJais9257&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</div>
+Explore my repositories, recent development work, and contributions:
+
+- [View All Repositories](https://github.com/YuvrajJais9257?tab=repositories)
+- [View Contribution Activity](https://github.com/YuvrajJais9257)
+- [Explore Featured Projects](https://github.com/YuvrajJais9257?tab=repositories)
+
+
 
 ---
 
